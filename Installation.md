@@ -1,0 +1,1 @@
+Download the Docker image [here](https://hub.docker.com/r/acreed1998/lrr-react/tags) and create a new container with it. By default the app runs on port 1777, but that can be changed/altered when creating a new container.
