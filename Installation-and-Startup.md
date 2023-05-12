@@ -1,0 +1,10 @@
+You can get the Docker image for the app [here](https://hub.docker.com/r/acreed1998/lrr-react/tags) and create a new container with it. By default the app runs on port 1777, but that can be changed/altered when creating a new container.
+
+When accessing the app for the first time you will see two fields
+
+![](https://i.imgur.com/zrZyniD.png)
+
+Only the server address is always required. The api key may be required based on your own Lanraragi configuration. After clicking "Set Address", if everything was set and configured correctly, you should be brought to the "Random" page and presented with archives to browse.
+
+Troubleshooting:
+You may need to enable CORS in your Lanraragi settings for this app to be able to make successful requests to the Lanraragi api. Once you update that setting and save the change you will have to restart your Lanraragi instance for the change to take effect.
