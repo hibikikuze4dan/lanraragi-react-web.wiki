@@ -1,4 +1,4 @@
-You can get the Docker image for the app [here](https://hub.docker.com/r/acreed1998/lrr-react/tags) and create a new container with it. By default the app runs on port 1777, but that can be changed/altered when creating a new container.
+Unless you're git and node savvy, the only way to run the app right now is through Docker. You can get the Docker image for the app [here](https://hub.docker.com/r/acreed1998/lrr-react/tags) and create a new container with it. By default the app runs on port 1777, but that can be changed/altered when creating a new container.
 
 When accessing the app for the first time you will see two fields
 
