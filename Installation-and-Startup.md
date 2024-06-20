@@ -12,4 +12,4 @@ Troubleshooting:
 
 You may need to enable CORS in your Lanraragi settings for this app to be able to make successful requests to the Lanraragi api. Once you update that setting and save the change you will have to restart your Lanraragi instance for the change to take effect.
 
-If you have No-Fun Mode enabled, you won't be able to view any images due to how the app currently makes requests to the Lanraragi API for images.
+If you have No-Fun Mode enabled, you won't be able to view any images due to how the app currently makes requests to the Lanraragi API for images unless you change the "Is No-Fun Mode Enabled on Lanraragi" setting on the settings page.
